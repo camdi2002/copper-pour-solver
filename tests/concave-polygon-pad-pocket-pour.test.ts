@@ -45,10 +45,7 @@ test("preserves copper pour inside a concave polygon pad pocket when clearance c
         layer: "top",
         connectivityKey: "net:GND",
         isSmtPad: true,
-        x: 0,
-        y: 0,
-        width: 1,
-        height: 1,
+        bounds: { minX: -0.5, minY: -0.5, maxX: 0.5, maxY: 0.5 },
       },
     ],
   }
